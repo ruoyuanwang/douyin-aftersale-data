@@ -40,6 +40,9 @@ test('fresh run limits rows within a page, exports and resumes without requests'
   const {dir,net,run}=await context(t,{maxRecords:2,expectedRecords:2},[[fixture(1),fixture(2),fixture(3),fixture(4)]]);
   assert.equal((await run('sample')).status,'verified');
   const list=await run('list');assert.equal(list.records,2);assert.equal(list.selection.excluded_count,2);
+  const loggedList=JSON.parse(await readFile(join(dir,'最近运行.json'),'utf8'));
+  assert.equal(loggedList.phase,'list');assert.equal(loggedList.request_count,0);
+  assert.deepEqual(loggedList.runs,[]);assert.ok(loggedList.elapsed_ms>=0);
   assert.equal((await run('enrich')).complete_for_saved_scope,true);
   const count=net.calls.length;assert.equal((await run('enrich')).attempted,0);assert.equal(net.calls.length,count);
   assert.equal((await exportScope(dir)).counts.aftersales,2);

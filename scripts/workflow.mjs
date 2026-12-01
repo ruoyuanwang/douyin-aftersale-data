@@ -116,7 +116,11 @@ export async function runWorkflow(config, pages, deps = {}) {
         missing_after_sale_ids:scope.afterSaleIds.filter(id=>!rows.some(r=>r.after_sale_id===id))};
       await save('售后清单.json',{pages,rows,duplicates,order_conflicts:conflicts,selection,result,scope_sha256:scopeHash});
       // Sample records must not create out-of-scope checkpoints on a limited list.
-      return {phase,status:result.errors.length?'failed':'listed',records:rows.length,pages:pages.length,selection,errors:result.errors};
+      const summary={phase,status:result.errors.length?'failed':'listed',records:rows.length,
+        pages:pages.length,selection,errors:result.errors,elapsed_ms:performance.now()-started,
+        local_save_ms:saveMs,request_count:requestRuns.reduce((n,r)=>n+r.runtime.request_count,0),runs:requestRuns};
+      await save('最近运行.json',summary);
+      return summary;
     }
     const list=await read('售后清单.json');
     if(list.scope_sha256 && list.scope_sha256!==scopeHash)throw new Error('清单范围不匹配');
