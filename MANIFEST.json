@@ -1,0 +1,29 @@
+{
+  "name": "douyin-aftersale-data",
+  "version": "2.0.0",
+  "files_sha256": {
+    "SKILL.md": "44ff2153d53176bf80e9174273fbc9125237ebdce90c057a01f8f4ec203389eb",
+    "README.md": "280a76b36214e422502f133f2b70c8c3b43bc97d16aabb9bd29d78b5dcba65c7",
+    "VERSION": "c28fcca53637bc88e124af1725df13cb98c69dedefd62fb3cdbe1cdb6b760624",
+    "agents/openai.yaml": "0cc67a0306d59d30021d4289966352e8e7d5e5bfcac4a08757fb29b6b6765277",
+    "references/onboarding.md": "d29f84e575112975121a49d3b1d7d66d31c6a6c571ffe6b3c8b909636787e2df",
+    "references/execution.md": "33a83786eacffa2c09494d4c4b385e284a04e03c6d40be48492874d6006507a3",
+    "references/data-contract.md": "09ec17078e11018ca5b35dc492e8da886e5fb4d1e39b788585909de68442380c",
+    "scripts/collector.js": "5c94f6303aac3066b490b89ca93820d077c8770fd39ce209ec9f6c4d0bad703b",
+    "scripts/page_transport.mjs": "ef0e5eeb2252d64bd3dc3a2b82ba1f3518256c4a703c03d955cc060ad529a5c8",
+    "scripts/session_fetch.mjs": "459156bd944a1887c39da961163baae88a2c9558e2a3d430970d5827a6a61938",
+    "scripts/init_run.mjs": "e44d53e81919b69a57fccd1f573cfd776d1d963ec37bc375b1bdff2a10116cc1",
+    "scripts/workflow.mjs": "9a69bbd2c5de81b76cdff8c6078094a9feee83834c888551566c6d1c3b7fd0ae",
+    "scripts/run_fixed_scope.mjs": "5f191a9602b6463e106be51233049cfd07fa762235cfbdc0d4af2cd3372b9f44",
+    "scripts/audit_fixed_scope.mjs": "4d3270c4b1053cc56bc659855509e6fc351fece95b273043374e5fde7803ea2d",
+    "scripts/export_fixed_scope.mjs": "4921819fb49362c3c008615c58e92099831983725e4d32e4e0e546dc98eac0e5",
+    "scripts/export_xlsx.py": "7a57311612160600b163605dab92ac63e54e07eb627819d4c7031ded2604ed9a",
+    "scripts/doctor.py": "1786e1cfeea8328cf6fe46f4b62484d695d4bc00d6043ed78d254f119648589f",
+    "scripts/package_skill.py": "2d1d7344d9bd8456c84281805f35bb122f3d30e11bcf646e4a594191be9e0eb2",
+    "scripts/test_collector.cjs": "8f1850ca48ba275a146f0ecf865fdae2fbcc3fe503759fa7688aa9042649311d",
+    "scripts/test_workflow.mjs": "6884a6573bde148df9a4d19c105e026a2db89bf7679aa97d2f251a089cab1978",
+    "scripts/test_export_xlsx.py": "1e5bfbfd48d16f9fe44571cb320f82545240511e507f8f3e2895f2fb1c74f185"
+  },
+  "contains_business_data": false,
+  "contains_credentials": false
+}

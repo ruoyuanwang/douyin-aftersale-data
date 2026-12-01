@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖店售后三类数据采集"
+  short_description: "引导登录、确定范围、只读采集抖店售后与聊天，支持断点恢复并导出 Excel"
+  default_prompt: "使用 $douyin-aftersale-data，先检查环境和登录态，落实我的采集范围，验证小样本后采集并导出 Excel。"
